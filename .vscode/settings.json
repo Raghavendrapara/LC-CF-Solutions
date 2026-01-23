@@ -1,0 +1,35 @@
+{
+    // --- 1. KILL STANDARD AUTOCOMPLETE ---
+    "editor.quickSuggestions": {
+        "other": false,
+        "comments": false,
+        "strings": false
+    },
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.parameterHints.enabled": false,
+    "editor.wordBasedSuggestions": "off",
+    "editor.snippetSuggestions": "none",
+    
+    // --- 2. KILL "GHOST TEXT" (Grey text ahead of cursor) ---
+    "editor.inlineSuggest.enabled": false,
+    
+    // --- 3. KILL ACCEPTANCE TRIGGERS ---
+    // This ensures that even if a menu appears by mistake, 
+    // hitting Enter or Tab won't insert it.
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.tabCompletion": "off",
+
+    // --- 4. KILL EXTENSION OVERRIDES (IntelliCode / AI) ---
+    // If you have the "IntelliCode" extension, it ignores standard settings.
+    "vsintellicode.suggestSelection.enabled": false,
+    "python.analysis.indexing": false, // Stops Python from indexing for suggestions
+
+    // --- 5. VISUAL SILENCE (No Squiggles) ---
+    "editor.errorSquiggles": "off",
+    "workbench.colorCustomizations": {
+        "editorError.foreground": "#00000000",
+        "editorWarning.foreground": "#00000000"
+    },
+    "files.eol": "\n",
+    "rust-analyzer.checkOnSave": false
+}
